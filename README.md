@@ -5,13 +5,15 @@
      Theme: Lavender + Purple + Magenta + Neon Pink + Cyan
 =============================================================== -->
 
+
 <div align="center">
 
-<img src="./assets/sanhita-pixel-banner.png"
+<img src="./assets/sanhita-pixel-banner.webp"
      width="100%"
-     alt="Sanhita Bhattacharjee - Female Pixel Art Developer"/>
+     alt="Sanhita Bhattacharjee - Pixel Art Developer"/>
 
-<br/>
+</div>
+
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=D8A7FF&center=true&vCenter=true&width=850&lines=Hey+There!+I'm+Sanhita+Bhattacharjee+%F0%9F%92%9C;Computer+Science+Engineering+Student+%F0%9F%92%BB;Cybersecurity+Enthusiast+%F0%9F%94%90;AI+%26+Full+Stack+Developer+%F0%9F%A4%96;Building+Ideas+Into+Reality+%E2%9C%A8" alt="Animated Introduction"/>
 
