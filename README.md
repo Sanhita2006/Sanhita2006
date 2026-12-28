@@ -16,26 +16,32 @@
 </div>
 
 
+<div align="center">
+
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=D8A7FF&center=true&vCenter=true&width=850&lines=Hey+There!+I'm+Sanhita+Bhattacharjee+%F0%9F%92%9C;Computer+Science+Engineering+Student+%F0%9F%92%BB;Cybersecurity+Enthusiast+%F0%9F%94%90;AI+%26+Full+Stack+Developer+%F0%9F%A4%96;Building+Ideas+Into+Reality+%E2%9C%A8" alt="Animated Introduction"/>
 
 <br/>
 
-### 💜 CODE • CREATE • INNOVATE • SECURE
+<h3>💜 CODE • CREATE • INNOVATE • SECURE</h3>
 
+<p>
 <img src="https://img.shields.io/badge/Cybersecurity-8A2BE2?style=for-the-badge&logo=hackthebox&logoColor=white"/>
 <img src="https://img.shields.io/badge/Artificial%20Intelligence-DA70D6?style=for-the-badge&logo=openai&logoColor=white"/>
 <img src="https://img.shields.io/badge/Full%20Stack%20Development-00BCD4?style=for-the-badge&logo=react&logoColor=white"/>
+</p>
 
-📍 Kolkata, West Bengal, India
+📍 **Kolkata, West Bengal, India**
 
 <br/>
 
 <a href="https://github.com/Sanhita2006">
 <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=flat-square&logo=github"/>
 </a>
+
 <a href="https://www.linkedin.com/in/sanhita-bhattacharjee-896283397/">
 <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin"/>
 </a>
+
 <a href="https://leetcode.com/u/SanhitaB_2006/">
 <img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=flat-square&logo=leetcode"/>
 </a>
@@ -43,6 +49,7 @@
 </div>
 
 ---
+
 
 <!-- ABOUT ME -->
 
