@@ -301,19 +301,32 @@ My learning journey includes certificates and achievements across different tech
 
 ---
 
-<!-- GITHUB STATS -->
+
+<!-- GITHUB STATISTICS -->
 
 <h2 align="center">📊 GITHUB STATISTICS</h2>
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Sanhita2006&show_icons=true&theme=midnight-purple&hide_border=true&rank_icon=github&include_all_commits=true"/>
+<img
+  width="49%"
+  src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api?username=Sanhita2006&show_icons=true&theme=midnight-purple&hide_border=true&count_private=true"
+/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sanhita2006&layout=compact&theme=midnight-purple&hide_border=true"/>
+<img
+  width="49%"
+  src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api/top-langs/?username=Sanhita2006&layout=compact&theme=midnight-purple&hide_border=true"
+/>
 
 <br/><br/>
 
-<img width="70%" src="https://streak-stats.demolab.com?user=Sanhita2006&theme=midnight-purple&hide_border=true"/>
+<!-- KEEP GITHUB STREAK CARD -->
+
+<img
+  width="70%"
+  src="https://streak-stats.demolab.com?user=Sanhita2006&theme=midnight-purple&hide_border=true"
+  alt="Sanhita's GitHub Streak Statistics"
+/>
 
 </div>
 
