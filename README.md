@@ -8,9 +8,10 @@
 
 <div align="center">
 
-<img src="./assets/sanhita-pixel-banner.webp"
+<img src="./assets/sanhita-pixel-banner.webp.png"
      width="100%"
      alt="Sanhita Bhattacharjee - Pixel Art Developer"/>
+     
 
 </div>
 
