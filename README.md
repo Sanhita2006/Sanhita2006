@@ -360,30 +360,112 @@ For the detailed company names, roles, duration and responsibilities, visit my L
 
 </div>
 
----
+## 📜 CERTIFICATIONS & LEARNING
 
-<!-- CERTIFICATES -->
+<p align="center">
+  <img src="https://img.shields.io/badge/CERTIFICATIONS-LEARNING-FF4B4B?style=for-the-badge&logo=googlescholar&logoColor=white"/>
+  <img src="https://img.shields.io/badge/TECHNICAL-GROWTH-4285F4?style=for-the-badge&logo=github&logoColor=white"/>
+  <img src="https://img.shields.io/badge/KNOWLEDGE-INNOVATION-FFD43B?style=for-the-badge&logo=bookstack&logoColor=black"/>
+</p>
 
-<h2 align="center">📜 CERTIFICATIONS & LEARNING</h2>
+<p align="center">
+  <i>Learning Continuously • Exploring Technology • Growing Every Day</i>
+</p>
 
-My learning journey includes certificates and achievements across different technical and innovation areas.
+<br/>
 
-- 🌌 NASA-related certificates and activities.
-- 🛰️ ISRO-related certificates and activities.
-- 🔐 Cybersecurity and technical learning.
-- 🤖 AI and Machine Learning.
-- 💻 Software development and programming.
-- 🏆 Hackathons and innovation challenges.
+<table width="100%">
+<tr>
+<td width="50%" align="center">
 
-<div align="center">
+### 🌌 NASA
 
-<a href="https://www.linkedin.com/in/sanhita-bhattacharjee-896283397/">
-<img src="https://img.shields.io/badge/EXPLORE%20MY%20CERTIFICATES-LinkedIn-DA70D6?style=for-the-badge&logo=linkedin"/>
-</a>
+<img src="https://img.shields.io/badge/NASA-SPACE%20LEARNING-E34F26?style=for-the-badge&logo=nasa&logoColor=white" alt="NASA Space Learning"/>
 
-</div>
+**Space & Technology**
 
----
+<sub>Space-related certificates and learning activities.</sub>
+
+</td>
+<td width="50%" align="center">
+
+### 🛰️ ISRO
+
+<img src="https://img.shields.io/badge/ISRO-SPACE%20EXPLORATION-4285F4?style=for-the-badge&logo=rocket&logoColor=white" alt="ISRO Space Exploration"/>
+
+**Science & Innovation**
+
+<sub>Space-related certificates and activities.</sub>
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" align="center">
+
+### 🔐 CYBERSECURITY
+
+<img src="https://img.shields.io/badge/CYBERSECURITY-TECHNICAL%20LEARNING-FFD43B?style=for-the-badge&logo=hackthebox&logoColor=black" alt="Cybersecurity Learning"/>
+
+**Security & Networking**
+
+<sub>Cybersecurity concepts and practical learning.</sub>
+
+</td>
+<td width="50%" align="center">
+
+### 🤖 AI & MACHINE LEARNING
+
+<img src="https://img.shields.io/badge/AI-MACHINE%20LEARNING-E34F26?style=for-the-badge&logo=python&logoColor=white" alt="AI and Machine Learning"/>
+
+**Artificial Intelligence**
+
+<sub>Exploring intelligent systems and ML technologies.</sub>
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" align="center">
+
+### 💻 SOFTWARE DEVELOPMENT
+
+<img src="https://img.shields.io/badge/DEVELOPMENT-PROGRAMMING-4285F4?style=for-the-badge&logo=github&logoColor=white" alt="Software Development"/>
+
+**Programming & Engineering**
+
+<sub>Building projects and strengthening development skills.</sub>
+
+</td>
+<td width="50%" align="center">
+
+### 🏆 HACKATHONS
+
+<img src="https://img.shields.io/badge/HACKATHONS-INNOVATION-FFD43B?style=for-the-badge&logo=devpost&logoColor=black" alt="Hackathons and Innovation"/>
+
+**Innovation & Collaboration**
+
+<sub>Learning through challenges and teamwork.</sub>
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/sanhita-bhattacharjee-896283397/">
+    <img src="https://img.shields.io/badge/VIEW%20ALL-MY%20CERTIFICATES-DA70D6?style=for-the-badge&logo=linkedin&logoColor=white" alt="View All My Certificates on LinkedIn"/>
+  </a>
+</p>
+
+<p align="center">
+  <sub>Explore my certifications, technical learning and achievements on LinkedIn.</sub>
+</p>
+
+<p align="center">
+  <b>📚 KEEP LEARNING • 🚀 KEEP EXPLORING • 💡 KEEP BUILDING</b>
+</p>
 
 
 
