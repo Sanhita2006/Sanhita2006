@@ -337,13 +337,7 @@ My learning journey includes certificates and achievements across different tech
 
 <br/><br/>
 
-<!-- KEEP GITHUB STREAK CARD -->
 
-<img
-  width="70%"
-  src="https://streak-stats.demolab.com?user=Sanhita2006&theme=midnight-purple&hide_border=true"
-  alt="Sanhita's GitHub Streak Statistics"
-/>
 
 </div>
 
