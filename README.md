@@ -301,6 +301,47 @@ My learning journey includes certificates and achievements across different tech
 
 ---
 
+---
+
+<h2 align="center">⚡ MY GITHUB ANALYTICS DASHBOARD</h2>
+
+<p align="center">
+  <i>Real-time insights into my coding journey, development activity and technical growth.</i>
+</p>
+
+<table width="100%">
+<tr>
+<td width="50%" align="center">
+<img src="assets/profile-analytics/isometric.svg"
+     width="100%"
+     alt="Isometric Contributions"/>
+</td>
+<td width="50%" align="center">
+<img src="assets/profile-analytics/monthly-activity.svg"
+     width="100%"
+     alt="Monthly Activity"/>
+</td>
+</tr>
+<tr>
+<td width="50%" align="center">
+<img src="assets/profile-analytics/language-distribution.svg"
+     width="100%"
+     alt="Language Distribution"/>
+</td>
+<td width="50%" align="center">
+<img src="assets/profile-analytics/engineering-activity.svg"
+     width="100%"
+     alt="Engineering Activity"/>
+</td>
+</tr>
+</table>
+
+<p align="center">
+  <i>Powered by GitHub GraphQL API, GitHub Actions and Python.</i>
+</p>
+
+---
+
 
 <!-- ============== GITHUB STATISTICS ============== -->
 
