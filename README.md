@@ -302,21 +302,38 @@ My learning journey includes certificates and achievements across different tech
 ---
 
 
-<!-- GITHUB STATISTICS -->
+<!-- ============== GITHUB STATISTICS ============== -->
 
 <h2 align="center">📊 GITHUB STATISTICS</h2>
 
 <div align="center">
 
+<!-- GITHUB OVERVIEW -->
 <img
-  width="49%"
-  src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api?username=Sanhita2006&show_icons=true&theme=midnight-purple&hide_border=true&count_private=true"
+  width="48%"
+  src="https://github-stats-extended.vercel.app/api?username=Sanhita2006&show_icons=true&theme=midnight-purple&hide_border=true&rank_icon=github&include_all_commits=true"
+  alt="GitHub Statistics"
 />
 
+<!-- TOP PROGRAMMING LANGUAGES -->
 <img
-  width="49%"
-  src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api/top-langs/?username=Sanhita2006&layout=compact&theme=midnight-purple&hide_border=true"
+  width="48%"
+  src="https://github-stats-extended.vercel.app/api/top-langs/?username=Sanhita2006&layout=compact&langs_count=8&theme=midnight-purple&hide_border=true"
+  alt="Most Used Languages"
 />
+
+<br/><br/>
+
+<!-- ORIGINAL STREAK CARD - KEEP THIS -->
+
+<img
+  width="70%"
+  src="https://streak-stats.demolab.com?user=Sanhita2006&theme=midnight-purple&hide_border=true"
+  alt="GitHub Streak Statistics"
+/>
+
+</div>
+
 
 <br/><br/>
 
