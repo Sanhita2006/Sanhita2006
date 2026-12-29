@@ -388,8 +388,11 @@ My learning journey includes certificates and achievements across different tech
 
 <br/><br/>
 
-<img src="https://github-profile-trophy.vercel.app/?username=Sanhita2006&theme=discord&no-frame=true&no-bg=true&margin-w=8&column=4" width="100%" alt="GitHub Trophies"/>
-
+<img
+  src="https://github-profile-trophy.vercel.app/?username=Sanhita2006&theme=tokyonight&row=1&column=7&margin-w=10&no-frame=true"
+  alt="GitHub Trophies"
+  width="100%"
+/>
 </div>
 
 ---
