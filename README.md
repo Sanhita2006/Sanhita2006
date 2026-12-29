@@ -224,35 +224,119 @@ An AI-focused application developed as part of my project-building and hackathon
 
 </div>
 
----
 
-<!-- HACKATHONS -->
+## 🏆 HACKATHONS & ACHIEVEMENTS
 
-<h2 align="center">🏆 HACKATHONS & ACHIEVEMENTS</h2>
+<p align="center">
+  <img src="https://img.shields.io/badge/HIGHLIGHTS-ACHIEVEMENTS-FF4B4B?style=for-the-badge&logo=github&logoColor=white"/>
+  <img src="https://img.shields.io/badge/INNOVATION-EXPERIENCE-4285F4?style=for-the-badge&logo=rocket&logoColor=white"/>
+  <img src="https://img.shields.io/badge/LEARNING-GROWTH-FFD43B?style=for-the-badge&logo=githubactions&logoColor=black"/>
+</p>
 
-<div align="center">
+<p align="center">
+  <i>Turning Ideas into Impact • Building Together • Celebrating Innovation</i>
+</p>
 
-<img src="https://img.shields.io/badge/HACKATHON-WINNER-FFD700?style=for-the-badge&logo=hackclub&logoColor=black"/>
+<br/>
 
-</div>
+<table width="100%">
+<tr>
+<td width="50%" align="center">
 
-| Achievement | Event |
-|:---|:---|
-| 🏆 Hackathon Winner | Hackathon Achievement |
-| 🚀 Buildathon | GDG TIU Buildathon |
-| 💡 Hackathon | SLAB Hackathon |
-| 🎯 24-Hour Hackathon | E-Cell Jadavpur |
-| ⚡ 24-Hour Hackathon | Jadavpur Hackathon |
-| 🌌 Space & Innovation | NASA-related achievement |
-| 🛰️ Space & Innovation | ISRO-related achievement |
+### 🏆 HACKTOBERFEST
 
-<div align="center">
+<img src="https://img.shields.io/badge/OPEN%20SOURCE-WINNER-E34F26?style=for-the-badge&logo=github&logoColor=white" alt="Open Source Winner"/>
 
-**Learning • Collaborating • Building • Innovating**
+**Open Source Contributions**
 
-</div>
+<sub>Recognized for open-source participation and contributions.</sub>
 
----
+</td>
+<td width="50%" align="center">
+
+### 🚀 GDG TIU BUILDATHON
+
+<img src="https://img.shields.io/badge/BUILDATHON-PARTICIPANT-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Buildathon Participant"/>
+
+**Innovation & Development**
+
+<sub>Collaborative building and problem-solving.</sub>
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" align="center">
+
+### 💡 SLAB HACKATHON
+
+<img src="https://img.shields.io/badge/HACKATHON-PARTICIPANT-FFD43B?style=for-the-badge&logo=hackthebox&logoColor=black" alt="Hackathon Participant"/>
+
+**Browser Agents**
+
+<sub>Exploring intelligent browser automation.</sub>
+
+</td>
+<td width="50%" align="center">
+
+### 🎯 E-CELL JADAVPUR
+
+<img src="https://img.shields.io/badge/24_HOUR-HACKATHON-E34F26?style=for-the-badge&logo=target&logoColor=white" alt="24 Hour Hackathon"/>
+
+**Innovation & Teamwork**
+
+<sub>Building solutions under time constraints.</sub>
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" align="center">
+
+### ⚡ JADAVPUR HACKATHON
+
+<img src="https://img.shields.io/badge/24_HOUR-HACKATHON-4285F4?style=for-the-badge&logo=lightning&logoColor=white" alt="24 Hour Hackathon"/>
+
+**Rapid Prototyping**
+
+<sub>Learning, collaborating and creating.</sub>
+
+</td>
+<td width="50%" align="center">
+
+### 🌌 NASA
+
+<img src="https://img.shields.io/badge/SPACE-RELATED_CERTIFICATE-FFD43B?style=for-the-badge&logo=nasa&logoColor=black" alt="NASA Certificate"/>
+
+**Space & Innovation**
+
+<sub>Space-related learning and achievement.</sub>
+
+</td>
+</tr>
+
+<tr>
+<td colspan="2" align="center">
+
+### 🛰️ ISRO
+
+<img src="https://img.shields.io/badge/SPACE-RELATED_CERTIFICATE-E34F26?style=for-the-badge&logo=rocket&logoColor=white" alt="ISRO Certificate"/>
+
+**Science, Technology & Space Innovation**
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/LEARN-FF4B4B?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/COLLABORATE-4285F4?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/INNOVATE-FFD43B?style=for-the-badge&logoColor=black"/>
+  <img src="https://img.shields.io/badge/BUILD-E34F26?style=for-the-badge"/>
+</p>
+
 
 <!-- INTERNSHIPS -->
 
