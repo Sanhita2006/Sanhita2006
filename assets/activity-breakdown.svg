@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="390" viewBox="0 0 1100 390">
+<rect width="100%" height="100%" rx="18" fill="#080d18"/>
+<rect x="25" y="20" width="510" height="340" rx="12" fill="#0d1422"/>
+<text x="47" y="57" fill="#f0f6fc" font-size="23" font-weight="bold">Monthly activity</text>
+<text x="47" y="91" fill="#aebdcc" font-size="15">Contributions per month</text>
+<rect x="58.0" y="285.0" width="22.2" height="0.0" rx="5" fill="#36f28c"/>
+<text x="69.2" y="276.0" text-anchor="middle" fill="#e6edf3" font-size="14">0</text>
+<text x="69.2" y="310" text-anchor="middle" fill="#c9d1d9" font-size="14">Jan</text>
+<rect x="96.4" y="285.0" width="22.2" height="0.0" rx="5" fill="#36f28c"/>
+<text x="107.5" y="276.0" text-anchor="middle" fill="#e6edf3" font-size="14">0</text>
+<text x="107.5" y="310" text-anchor="middle" fill="#c9d1d9" font-size="14">Feb</text>
+<rect x="134.7" y="285.0" width="22.2" height="0.0" rx="5" fill="#36f28c"/>
+<text x="145.8" y="276.0" text-anchor="middle" fill="#e6edf3" font-size="14">0</text>
+<text x="145.8" y="310" text-anchor="middle" fill="#c9d1d9" font-size="14">Mar</text>
+<rect x="173.1" y="285.0" width="22.2" height="0.0" rx="5" fill="#36f28c"/>
+<text x="184.2" y="276.0" text-anchor="middle" fill="#e6edf3" font-size="14">0</text>
+<text x="184.2" y="310" text-anchor="middle" fill="#c9d1d9" font-size="14">Apr</text>
+<rect x="211.4" y="285.0" width="22.2" height="0.0" rx="5" fill="#36f28c"/>
+<text x="222.5" y="276.0" text-anchor="middle" fill="#e6edf3" font-size="14">0</text>
+<text x="222.5" y="310" text-anchor="middle" fill="#c9d1d9" font-size="14">May</text>
+<rect x="249.7" y="284.1" width="22.2" height="0.9" rx="5" fill="#36f28c"/>
+<text x="260.8" y="275.1" text-anchor="middle" fill="#e6edf3" font-size="14">1</text>
+<text x="260.8" y="310" text-anchor="middle" fill="#c9d1d9" font-size="14">Jun</text>
+<rect x="288.1" y="268.1" width="22.2" height="16.9" rx="5" fill="#36f28c"/>
+<text x="299.2" y="259.1" text-anchor="middle" fill="#e6edf3" font-size="14">18</text>
+<text x="299.2" y="310" text-anchor="middle" fill="#c9d1d9" font-size="14">Jul</text>
+<rect x="326.4" y="279.4" width="22.2" height="5.6" rx="5" fill="#36f28c"/>
+<text x="337.5" y="270.4" text-anchor="middle" fill="#e6edf3" font-size="14">6</text>
+<text x="337.5" y="310" text-anchor="middle" fill="#c9d1d9" font-size="14">Aug</text>
+<rect x="364.7" y="285.0" width="22.2" height="0.0" rx="5" fill="#36f28c"/>
+<text x="375.8" y="276.0" text-anchor="middle" fill="#e6edf3" font-size="14">0</text>
+<text x="375.8" y="310" text-anchor="middle" fill="#c9d1d9" font-size="14">Sep</text>
+<rect x="403.1" y="265.2" width="22.2" height="19.8" rx="5" fill="#36f28c"/>
+<text x="414.2" y="256.2" text-anchor="middle" fill="#e6edf3" font-size="14">21</text>
+<text x="414.2" y="310" text-anchor="middle" fill="#c9d1d9" font-size="14">Oct</text>
+<rect x="441.4" y="234.2" width="22.2" height="50.8" rx="5" fill="#36f28c"/>
+<text x="452.5" y="225.2" text-anchor="middle" fill="#e6edf3" font-size="14">54</text>
+<text x="452.5" y="310" text-anchor="middle" fill="#c9d1d9" font-size="14">Nov</text>
+<rect x="479.7" y="140.0" width="22.2" height="145.0" rx="5" fill="#36f28c"/>
+<text x="490.8" y="131.0" text-anchor="middle" fill="#e6edf3" font-size="14">154</text>
+<text x="490.8" y="310" text-anchor="middle" fill="#c9d1d9" font-size="14">Dec</text>
+<rect x="565" y="20" width="510" height="340" rx="12" fill="#0d1422"/>
+<text x="587" y="57" fill="#f0f6fc" font-size="23" font-weight="bold">Contributions by weekday</text>
+<text x="587" y="91" fill="#aebdcc" font-size="15">Your coding activity throughout the week</text>
+<rect x="605.4" y="249.9" width="35.0" height="35.1" rx="5" fill="#19dcb0"/>
+<text x="622.9" y="240.9" text-anchor="middle" fill="#e6edf3" font-size="14">22</text>
+<text x="622.9" y="310" text-anchor="middle" fill="#c9d1d9" font-size="14">Mon</text>
+<rect x="671.1" y="176.6" width="35.0" height="108.4" rx="5" fill="#13c9dc"/>
+<text x="688.6" y="167.6" text-anchor="middle" fill="#e6edf3" font-size="14">68</text>
+<text x="688.6" y="310" text-anchor="middle" fill="#c9d1d9" font-size="14">Tue</text>
+<rect x="736.8" y="249.9" width="35.0" height="35.1" rx="5" fill="#43c7f2"/>
+<text x="754.3" y="240.9" text-anchor="middle" fill="#e6edf3" font-size="14">22</text>
+<text x="754.3" y="310" text-anchor="middle" fill="#c9d1d9" font-size="14">Wed</text>
+<rect x="802.5" y="281.8" width="35.0" height="3.2" rx="5" fill="#729bff"/>
+<text x="820.0" y="272.8" text-anchor="middle" fill="#e6edf3" font-size="14">2</text>
+<text x="820.0" y="310" text-anchor="middle" fill="#c9d1d9" font-size="14">Thu</text>
+<rect x="868.2" y="281.8" width="35.0" height="3.2" rx="5" fill="#a17cff"/>
+<text x="885.7" y="272.8" text-anchor="middle" fill="#e6edf3" font-size="14">2</text>
+<text x="885.7" y="310" text-anchor="middle" fill="#c9d1d9" font-size="14">Fri</text>
+<rect x="933.9" y="210.1" width="35.0" height="74.9" rx="5" fill="#d45df0"/>
+<text x="951.4" y="201.1" text-anchor="middle" fill="#e6edf3" font-size="14">47</text>
+<text x="951.4" y="310" text-anchor="middle" fill="#c9d1d9" font-size="14">Sat</text>
+<rect x="999.6" y="140.0" width="35.0" height="145.0" rx="5" fill="#38ef91"/>
+<text x="1017.1" y="131.0" text-anchor="middle" fill="#e6edf3" font-size="14">91</text>
+<text x="1017.1" y="310" text-anchor="middle" fill="#c9d1d9" font-size="14">Sun</text>
+</svg>
