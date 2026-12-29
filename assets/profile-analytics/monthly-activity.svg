@@ -1,0 +1,158 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+    width="700" height="320" viewBox="0 0 700 320">
+    <defs>
+      <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0%" stop-color="#071c1b"/>
+        <stop offset="100%" stop-color="#03100f"/>
+      </linearGradient>
+      <linearGradient id="bar" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0%" stop-color="#67f5dc"/>
+        <stop offset="100%" stop-color="#079b85"/>
+      </linearGradient>
+    </defs>
+    <rect x="2" y="2" width="696" height="316" rx="15"
+      fill="url(#bg)" stroke="#42d9bd" stroke-width="1.4"/>
+    <text x="24" y="35" fill="#55f5d0"
+      font-family="monospace" font-size="19" font-weight="bold">
+      &gt; MONTHLY_ACTIVITY
+    </text>
+    <line x1="22" y1="52" x2="678" y2="52"
+      stroke="#286d61" opacity=".8"/>
+    
+    <text x="25" y="80" fill="#a5d8d1"
+      font-family="monospace" font-size="13">
+      GitHub contribution activity per month
+    </text>
+    
+        <rect x="35" y="240.0" width="30"
+          height="0.0" rx="4" fill="url(#bar)"/>
+        <text x="50" y="235.0" text-anchor="middle"
+          fill="#e4fffa" font-size="11" font-family="monospace">
+          0
+        </text>
+        <text x="50" y="265" text-anchor="middle"
+          fill="#a5d8d1" font-size="11" font-family="monospace">
+          Jan
+        </text>
+        
+        <rect x="89" y="240.0" width="30"
+          height="0.0" rx="4" fill="url(#bar)"/>
+        <text x="104" y="235.0" text-anchor="middle"
+          fill="#e4fffa" font-size="11" font-family="monospace">
+          0
+        </text>
+        <text x="104" y="265" text-anchor="middle"
+          fill="#a5d8d1" font-size="11" font-family="monospace">
+          Feb
+        </text>
+        
+        <rect x="143" y="240.0" width="30"
+          height="0.0" rx="4" fill="url(#bar)"/>
+        <text x="158" y="235.0" text-anchor="middle"
+          fill="#e4fffa" font-size="11" font-family="monospace">
+          0
+        </text>
+        <text x="158" y="265" text-anchor="middle"
+          fill="#a5d8d1" font-size="11" font-family="monospace">
+          Mar
+        </text>
+        
+        <rect x="197" y="240.0" width="30"
+          height="0.0" rx="4" fill="url(#bar)"/>
+        <text x="212" y="235.0" text-anchor="middle"
+          fill="#e4fffa" font-size="11" font-family="monospace">
+          0
+        </text>
+        <text x="212" y="265" text-anchor="middle"
+          fill="#a5d8d1" font-size="11" font-family="monospace">
+          Apr
+        </text>
+        
+        <rect x="251" y="240.0" width="30"
+          height="0.0" rx="4" fill="url(#bar)"/>
+        <text x="266" y="235.0" text-anchor="middle"
+          fill="#e4fffa" font-size="11" font-family="monospace">
+          0
+        </text>
+        <text x="266" y="265" text-anchor="middle"
+          fill="#a5d8d1" font-size="11" font-family="monospace">
+          May
+        </text>
+        
+        <rect x="305" y="239.1216216216216" width="30"
+          height="0.8783783783783784" rx="4" fill="url(#bar)"/>
+        <text x="320" y="234.1216216216216" text-anchor="middle"
+          fill="#e4fffa" font-size="11" font-family="monospace">
+          1
+        </text>
+        <text x="320" y="265" text-anchor="middle"
+          fill="#a5d8d1" font-size="11" font-family="monospace">
+          Jun
+        </text>
+        
+        <rect x="359" y="224.1891891891892" width="30"
+          height="15.810810810810812" rx="4" fill="url(#bar)"/>
+        <text x="374" y="219.1891891891892" text-anchor="middle"
+          fill="#e4fffa" font-size="11" font-family="monospace">
+          18
+        </text>
+        <text x="374" y="265" text-anchor="middle"
+          fill="#a5d8d1" font-size="11" font-family="monospace">
+          Jul
+        </text>
+        
+        <rect x="413" y="234.72972972972974" width="30"
+          height="5.27027027027027" rx="4" fill="url(#bar)"/>
+        <text x="428" y="229.72972972972974" text-anchor="middle"
+          fill="#e4fffa" font-size="11" font-family="monospace">
+          6
+        </text>
+        <text x="428" y="265" text-anchor="middle"
+          fill="#a5d8d1" font-size="11" font-family="monospace">
+          Aug
+        </text>
+        
+        <rect x="467" y="240.0" width="30"
+          height="0.0" rx="4" fill="url(#bar)"/>
+        <text x="482" y="235.0" text-anchor="middle"
+          fill="#e4fffa" font-size="11" font-family="monospace">
+          0
+        </text>
+        <text x="482" y="265" text-anchor="middle"
+          fill="#a5d8d1" font-size="11" font-family="monospace">
+          Sep
+        </text>
+        
+        <rect x="521" y="221.55405405405406" width="30"
+          height="18.445945945945944" rx="4" fill="url(#bar)"/>
+        <text x="536" y="216.55405405405406" text-anchor="middle"
+          fill="#e4fffa" font-size="11" font-family="monospace">
+          21
+        </text>
+        <text x="536" y="265" text-anchor="middle"
+          fill="#a5d8d1" font-size="11" font-family="monospace">
+          Oct
+        </text>
+        
+        <rect x="575" y="192.56756756756758" width="30"
+          height="47.43243243243243" rx="4" fill="url(#bar)"/>
+        <text x="590" y="187.56756756756758" text-anchor="middle"
+          fill="#e4fffa" font-size="11" font-family="monospace">
+          54
+        </text>
+        <text x="590" y="265" text-anchor="middle"
+          fill="#a5d8d1" font-size="11" font-family="monospace">
+          Nov
+        </text>
+        
+        <rect x="629" y="110.0" width="30"
+          height="130.0" rx="4" fill="url(#bar)"/>
+        <text x="644" y="105.0" text-anchor="middle"
+          fill="#e4fffa" font-size="11" font-family="monospace">
+          148
+        </text>
+        <text x="644" y="265" text-anchor="middle"
+          fill="#a5d8d1" font-size="11" font-family="monospace">
+          Dec
+        </text>
+        </svg>

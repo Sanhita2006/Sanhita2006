@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+    width="700" height="320" viewBox="0 0 700 320">
+    <defs>
+      <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0%" stop-color="#071c1b"/>
+        <stop offset="100%" stop-color="#03100f"/>
+      </linearGradient>
+      <linearGradient id="bar" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0%" stop-color="#67f5dc"/>
+        <stop offset="100%" stop-color="#079b85"/>
+      </linearGradient>
+    </defs>
+    <rect x="2" y="2" width="696" height="316" rx="15"
+      fill="url(#bg)" stroke="#42d9bd" stroke-width="1.4"/>
+    <text x="24" y="35" fill="#55f5d0"
+      font-family="monospace" font-size="19" font-weight="bold">
+      &gt; ENGINEERING_ACTIVITY
+    </text>
+    <line x1="22" y1="52" x2="678" y2="52"
+      stroke="#286d61" opacity=".8"/>
+    
+    <text x="25" y="80" fill="#a5d8d1"
+      font-family="monospace" font-size="13">
+      GitHub engineering activity - trailing 365 days
+    </text>
+    
+        <polygon points="350.0,155.0 385.0,190.0 350.0,225.0 315.0,190.0"
+          fill="none" stroke="#286d61" stroke-width="1"/>
+        
+        <polygon points="350.0,120.0 420.0,190.0 350.0,260.0 280.0,190.0"
+          fill="none" stroke="#286d61" stroke-width="1"/>
+        
+        <polygon points="350.0,85.0 455.0,190.0 350.0,295.0 245.0,190.0"
+          fill="none" stroke="#286d61" stroke-width="1"/>
+        
+        <polygon points="350.0,50.0 490.0,190.0 350.0,330.0 210.0,190.00000000000003"
+          fill="none" stroke="#286d61" stroke-width="1"/>
+        
+        <text x="350.0" y="25.0"
+          text-anchor="middle" fill="#e5fff9"
+          font-size="13" font-family="monospace"
+          font-weight="bold">Commits: 204</text>
+        
+        <text x="515.0" y="190.0"
+          text-anchor="middle" fill="#e5fff9"
+          font-size="13" font-family="monospace"
+          font-weight="bold">Issues: 3</text>
+        
+        <text x="350.0" y="355.0"
+          text-anchor="middle" fill="#e5fff9"
+          font-size="13" font-family="monospace"
+          font-weight="bold">PRs: 0</text>
+        
+        <text x="185.0" y="190.00000000000003"
+          text-anchor="middle" fill="#e5fff9"
+          font-size="13" font-family="monospace"
+          font-weight="bold">Reviews: 0</text>
+        
+    <polygon points="350.0,50.0 352.05882352941177,190.0 350.0,190.0 350.0,190.0"
+      fill="#3de2bf" fill-opacity=".25"
+      stroke="#48e8d0" stroke-width="2"/>
+    <circle cx="350.0" cy="50.0" r="4" fill="#67f5dc"/><circle cx="352.05882352941177" cy="190.0" r="4" fill="#67f5dc"/><circle cx="350.0" cy="190.0" r="4" fill="#67f5dc"/><circle cx="350.0" cy="190.0" r="4" fill="#67f5dc"/></svg>
