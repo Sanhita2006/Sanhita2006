@@ -387,12 +387,13 @@ My learning journey includes certificates and achievements across different tech
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Sanhita2006&theme=midnight_purple" width="100%" alt="GitHub Profile Summary"/>
 
 <br/><br/>
-
-<img
-  src="https://github-profile-trophy.vercel.app/?username=Sanhita2006&theme=tokyonight&row=1&column=7&margin-w=10&no-frame=true"
-  alt="GitHub Trophies"
-  width="100%"
-/>
+<a href="https://github.com/ryo-ma/github-profile-trophy" target="_blank">
+  <img
+    src="https://gitshine.com/trophy?username=Sanhita2006&theme=tokyonight&row=1&column=7&margin-w=10&no-frame=true"
+    alt="GitHub Trophies"
+    width="100%"
+  />
+</a>
 </div>
 
 ---
