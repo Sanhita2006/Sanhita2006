@@ -380,6 +380,40 @@ My learning journey includes certificates and achievements across different tech
 
 ---
 
+<!-- LIVE GITHUB CONTRIBUTION ANALYTICS -->
+
+<h2 align="center">💚 MY CONTRIBUTION ANALYTICS</h2>
+
+<h3 align="center">🟩 A Year of Coding Contributions</h3>
+
+<div align="center">
+  <img
+    src="assets/contribution-3d.svg"
+    width="100%"
+    alt="3D GitHub Contribution Calendar"
+  />
+</div>
+
+<br/>
+
+<h3 align="center">📊 Coding Activity Breakdown</h3>
+
+<div align="center">
+  <img
+    src="assets/activity-breakdown.svg"
+    width="100%"
+    alt="Monthly and Weekday GitHub Activity"
+  />
+</div>
+
+<p align="center">
+  <i>Automatically updated using GitHub Actions and GitHub GraphQL API.</i>
+</p>
+
+---
+
+---
+
 <!-- PROFILE SUMMARY -->
 
 <h2 align="center">✨ GITHUB PROFILE OVERVIEW</h2>
