@@ -26,7 +26,7 @@
     
         <circle cx="145" cy="180" r="75"
           fill="none" stroke="#42e6b8" stroke-width="24"
-          stroke-dasharray="206.71415269109667 264.5247453473723"
+          stroke-dasharray="206.45949630708978 264.77940173137915"
           stroke-dashoffset="0"
           transform="rotate(-90 145 180)"/>
         
@@ -35,12 +35,12 @@
           font-family="monospace" font-size="14">TypeScript</text>
         <text x="655" y="120" text-anchor="end"
           fill="#e8fffa" font-family="monospace"
-          font-size="14" font-weight="bold">43.9%</text>
+          font-size="14" font-weight="bold">43.8%</text>
         
         <circle cx="145" cy="180" r="75"
           fill="none" stroke="#53d7ef" stroke-width="24"
-          stroke-dasharray="70.9850207771869 400.25387726128207"
-          stroke-dashoffset="-206.71415269109667"
+          stroke-dasharray="70.8975725377972 400.34132550067176"
+          stroke-dashoffset="-206.45949630708978"
           transform="rotate(-90 145 180)"/>
         
         <circle cx="285" cy="144" r="5" fill="#53d7ef"/>
@@ -48,12 +48,12 @@
           font-family="monospace" font-size="14">C++</text>
         <text x="655" y="149" text-anchor="end"
           fill="#e8fffa" font-family="monospace"
-          font-size="14" font-weight="bold">15.1%</text>
+          font-size="14" font-weight="bold">15.0%</text>
         
         <circle cx="145" cy="180" r="75"
           fill="none" stroke="#a78bfa" stroke-width="24"
-          stroke-dasharray="62.52135328525804 408.7175447532109"
-          stroke-dashoffset="-277.69917346828356"
+          stroke-dasharray="62.444331651549994 408.794566386919"
+          stroke-dashoffset="-277.35706884488695"
           transform="rotate(-90 145 180)"/>
         
         <circle cx="285" cy="173" r="5" fill="#a78bfa"/>
@@ -65,34 +65,34 @@
         
         <circle cx="145" cy="180" r="75"
           fill="none" stroke="#f4d35e" stroke-width="24"
-          stroke-dasharray="36.301941580415644 434.9369564580533"
-          stroke-dashoffset="-340.2205267535416"
+          stroke-dasharray="36.41431149821114 434.8245865402578"
+          stroke-dashoffset="-339.80140049643694"
           transform="rotate(-90 145 180)"/>
         
         <circle cx="285" cy="202" r="5" fill="#f4d35e"/>
         <text x="302" y="207" fill="#e8fffa"
-          font-family="monospace" font-size="14">C</text>
+          font-family="monospace" font-size="14">Python</text>
         <text x="655" y="207" text-anchor="end"
           fill="#e8fffa" font-family="monospace"
           font-size="14" font-weight="bold">7.7%</text>
         
         <circle cx="145" cy="180" r="75"
           fill="none" stroke="#ef85c2" stroke-width="24"
-          stroke-dasharray="35.877979390140275 435.36091864832866"
-          stroke-dashoffset="-376.52246833395725"
+          stroke-dasharray="36.25722030199833 434.9816777364706"
+          stroke-dashoffset="-376.2157119946481"
           transform="rotate(-90 145 180)"/>
         
         <circle cx="285" cy="231" r="5" fill="#ef85c2"/>
         <text x="302" y="236" fill="#e8fffa"
-          font-family="monospace" font-size="14">Python</text>
+          font-family="monospace" font-size="14">C</text>
         <text x="655" y="236" text-anchor="end"
           fill="#e8fffa" font-family="monospace"
-          font-size="14" font-weight="bold">7.6%</text>
+          font-size="14" font-weight="bold">7.7%</text>
         
         <circle cx="145" cy="180" r="75"
           fill="none" stroke="#91a7a9" stroke-width="24"
-          stroke-dasharray="21.542220717193008 449.69667732127596"
-          stroke-dashoffset="-412.40044772409755"
+          stroke-dasharray="21.515682311573936 449.72321572689503"
+          stroke-dashoffset="-412.4729322966464"
           transform="rotate(-90 145 180)"/>
         
         <circle cx="285" cy="260" r="5" fill="#91a7a9"/>
