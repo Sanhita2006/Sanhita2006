@@ -79,9 +79,9 @@
           May
         </text>
         
-        <rect x="305" y="239.16666666666666" width="30"
-          height="0.8333333333333333" rx="4" fill="url(#bar)"/>
-        <text x="320" y="234.16666666666666" text-anchor="middle"
+        <rect x="305" y="239.24418604651163" width="30"
+          height="0.7558139534883721" rx="4" fill="url(#bar)"/>
+        <text x="320" y="234.24418604651163" text-anchor="middle"
           fill="#e4fffa" font-size="11" font-family="monospace">
           1
         </text>
@@ -90,9 +90,9 @@
           Jun
         </text>
         
-        <rect x="359" y="225.0" width="30"
-          height="15.0" rx="4" fill="url(#bar)"/>
-        <text x="374" y="220.0" text-anchor="middle"
+        <rect x="359" y="226.3953488372093" width="30"
+          height="13.604651162790699" rx="4" fill="url(#bar)"/>
+        <text x="374" y="221.3953488372093" text-anchor="middle"
           fill="#e4fffa" font-size="11" font-family="monospace">
           18
         </text>
@@ -101,9 +101,9 @@
           Jul
         </text>
         
-        <rect x="413" y="235.0" width="30"
-          height="5.0" rx="4" fill="url(#bar)"/>
-        <text x="428" y="230.0" text-anchor="middle"
+        <rect x="413" y="235.46511627906978" width="30"
+          height="4.534883720930233" rx="4" fill="url(#bar)"/>
+        <text x="428" y="230.46511627906978" text-anchor="middle"
           fill="#e4fffa" font-size="11" font-family="monospace">
           6
         </text>
@@ -123,9 +123,9 @@
           Sep
         </text>
         
-        <rect x="521" y="222.5" width="30"
-          height="17.5" rx="4" fill="url(#bar)"/>
-        <text x="536" y="217.5" text-anchor="middle"
+        <rect x="521" y="224.12790697674419" width="30"
+          height="15.872093023255813" rx="4" fill="url(#bar)"/>
+        <text x="536" y="219.12790697674419" text-anchor="middle"
           fill="#e4fffa" font-size="11" font-family="monospace">
           21
         </text>
@@ -134,9 +134,9 @@
           Oct
         </text>
         
-        <rect x="575" y="195.0" width="30"
-          height="45.0" rx="4" fill="url(#bar)"/>
-        <text x="590" y="190.0" text-anchor="middle"
+        <rect x="575" y="199.18604651162792" width="30"
+          height="40.81395348837209" rx="4" fill="url(#bar)"/>
+        <text x="590" y="194.18604651162792" text-anchor="middle"
           fill="#e4fffa" font-size="11" font-family="monospace">
           54
         </text>
@@ -149,7 +149,7 @@
           height="130.0" rx="4" fill="url(#bar)"/>
         <text x="644" y="105.0" text-anchor="middle"
           fill="#e4fffa" font-size="11" font-family="monospace">
-          156
+          172
         </text>
         <text x="644" y="265" text-anchor="middle"
           fill="#a5d8d1" font-size="11" font-family="monospace">

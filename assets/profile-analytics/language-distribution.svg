@@ -21,12 +21,12 @@
     
     <text x="25" y="80" fill="#a5d8d1"
       font-size="13" font-family="monospace">
-      Repository language bytes / 31 repositories
+      Repository language bytes / 33 repositories
     </text>
     
         <circle cx="145" cy="180" r="75"
           fill="none" stroke="#42e6b8" stroke-width="24"
-          stroke-dasharray="206.45949630708978 264.77940173137915"
+          stroke-dasharray="221.83021853134656 249.4086795071224"
           stroke-dashoffset="0"
           transform="rotate(-90 145 180)"/>
         
@@ -35,12 +35,12 @@
           font-family="monospace" font-size="14">TypeScript</text>
         <text x="655" y="120" text-anchor="end"
           fill="#e8fffa" font-family="monospace"
-          font-size="14" font-weight="bold">43.8%</text>
+          font-size="14" font-weight="bold">47.1%</text>
         
         <circle cx="145" cy="180" r="75"
           fill="none" stroke="#53d7ef" stroke-width="24"
-          stroke-dasharray="70.8975725377972 400.34132550067176"
-          stroke-dashoffset="-206.45949630708978"
+          stroke-dasharray="62.117045391632566 409.1218526468364"
+          stroke-dashoffset="-221.83021853134656"
           transform="rotate(-90 145 180)"/>
         
         <circle cx="285" cy="144" r="5" fill="#53d7ef"/>
@@ -48,12 +48,12 @@
           font-family="monospace" font-size="14">C++</text>
         <text x="655" y="149" text-anchor="end"
           fill="#e8fffa" font-family="monospace"
-          font-size="14" font-weight="bold">15.0%</text>
+          font-size="14" font-weight="bold">13.2%</text>
         
         <circle cx="145" cy="180" r="75"
           fill="none" stroke="#a78bfa" stroke-width="24"
-          stroke-dasharray="62.444331651549994 408.794566386919"
-          stroke-dashoffset="-277.35706884488695"
+          stroke-dasharray="54.81859023362584 416.4203078048431"
+          stroke-dashoffset="-283.9472639229791"
           transform="rotate(-90 145 180)"/>
         
         <circle cx="285" cy="173" r="5" fill="#a78bfa"/>
@@ -61,12 +61,12 @@
           font-family="monospace" font-size="14">HTML</text>
         <text x="655" y="178" text-anchor="end"
           fill="#e8fffa" font-family="monospace"
-          font-size="14" font-weight="bold">13.3%</text>
+          font-size="14" font-weight="bold">11.6%</text>
         
         <circle cx="145" cy="180" r="75"
           fill="none" stroke="#f4d35e" stroke-width="24"
-          stroke-dasharray="36.41431149821114 434.8245865402578"
-          stroke-dashoffset="-339.80140049643694"
+          stroke-dasharray="43.8553578679961 427.3835401704729"
+          stroke-dashoffset="-338.765854156605"
           transform="rotate(-90 145 180)"/>
         
         <circle cx="285" cy="202" r="5" fill="#f4d35e"/>
@@ -74,12 +74,12 @@
           font-family="monospace" font-size="14">Python</text>
         <text x="655" y="207" text-anchor="end"
           fill="#e8fffa" font-family="monospace"
-          font-size="14" font-weight="bold">7.7%</text>
+          font-size="14" font-weight="bold">9.3%</text>
         
         <circle cx="145" cy="180" r="75"
           fill="none" stroke="#ef85c2" stroke-width="24"
-          stroke-dasharray="36.25722030199833 434.9816777364706"
-          stroke-dashoffset="-376.2157119946481"
+          stroke-dasharray="31.766833738531098 439.47206429993787"
+          stroke-dashoffset="-382.62121202460105"
           transform="rotate(-90 145 180)"/>
         
         <circle cx="285" cy="231" r="5" fill="#ef85c2"/>
@@ -87,12 +87,12 @@
           font-family="monospace" font-size="14">C</text>
         <text x="655" y="236" text-anchor="end"
           fill="#e8fffa" font-family="monospace"
-          font-size="14" font-weight="bold">7.7%</text>
+          font-size="14" font-weight="bold">6.7%</text>
         
         <circle cx="145" cy="180" r="75"
           fill="none" stroke="#91a7a9" stroke-width="24"
-          stroke-dasharray="21.515682311573936 449.72321572689503"
-          stroke-dashoffset="-412.4729322966464"
+          stroke-dasharray="20.85091611187501 450.38798192659397"
+          stroke-dashoffset="-414.38804576313214"
           transform="rotate(-90 145 180)"/>
         
         <circle cx="285" cy="260" r="5" fill="#91a7a9"/>
@@ -100,7 +100,7 @@
           font-family="monospace" font-size="14">JavaScript</text>
         <text x="655" y="265" text-anchor="end"
           fill="#e8fffa" font-family="monospace"
-          font-size="14" font-weight="bold">4.6%</text>
+          font-size="14" font-weight="bold">4.4%</text>
         
     <text x="145" y="185" text-anchor="middle"
       fill="#d5fff5" font-size="12" font-weight="bold"
