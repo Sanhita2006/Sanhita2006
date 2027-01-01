@@ -48,6 +48,10 @@
 
 </div>
 
+<p align="center">
+  <img src="./assets/neon-divider.svg" width="100%" alt="Neon Gradient Divider"/>
+</p>
+
 ---
 
 
