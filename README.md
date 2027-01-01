@@ -62,7 +62,9 @@
   <img src="https://raw.githubusercontent.com/Sanhita2006/Sanhita2006/main/assets/sanhita-terminal-about.gif" alt="Sanhita Animated Terminal About Me" width="100%"/>
 </p>
 
----
+<p align="center">
+  <img src="./assets/neon-divider.svg" width="100%" alt="Neon Gradient Divider"/>
+</p>
 
 <!-- CONNECT -->
 
@@ -85,7 +87,9 @@
 
 </div>
 
----
+<p align="center">
+  <img src="./assets/neon-divider.svg" width="100%" alt="Neon Gradient Divider"/>
+</p>
 
 <!-- TECH STACK -->
 
@@ -146,7 +150,9 @@
 
 </div>
 
----
+<p align="center">
+  <img src="./assets/neon-divider.svg" width="100%" alt="Neon Gradient Divider"/>
+</p>
 
 <!-- PROJECTS -->
 
@@ -213,7 +219,9 @@ An AI-focused application developed as part of my project-building and hackathon
 </a>
 
 </div>
-
+<p align="center">
+  <img src="./assets/neon-divider.svg" width="100%" alt="Neon Gradient Divider"/>
+</p>
 
 ## 🏆 HACKATHONS & ACHIEVEMENTS
 
@@ -326,7 +334,9 @@ An AI-focused application developed as part of my project-building and hackathon
   <img src="https://img.shields.io/badge/INNOVATE-FFD43B?style=for-the-badge&logoColor=black"/>
   <img src="https://img.shields.io/badge/BUILD-E34F26?style=for-the-badge"/>
 </p>
-
+<p align="center">
+  <img src="./assets/neon-divider.svg" width="100%" alt="Neon Gradient Divider"/>
+</p>
 
 <!-- INTERNSHIPS -->
 
@@ -349,6 +359,10 @@ For the detailed company names, roles, duration and responsibilities, visit my L
 </a>
 
 </div>
+
+<p align="center">
+  <img src="./assets/neon-divider.svg" width="100%" alt="Neon Gradient Divider"/>
+</p>
 
 ## 📜 CERTIFICATIONS & LEARNING
 
@@ -456,7 +470,9 @@ For the detailed company names, roles, duration and responsibilities, visit my L
 <p align="center">
   <b>📚 KEEP LEARNING • 🚀 KEEP EXPLORING • 💡 KEEP BUILDING</b>
 </p>
-
+<p align="center">
+  <img src="./assets/neon-divider.svg" width="100%" alt="Neon Gradient Divider"/>
+</p>
 
 
 
@@ -499,7 +515,9 @@ For the detailed company names, roles, duration and responsibilities, visit my L
 
 </div>
 
----
+<p align="center">
+  <img src="./assets/neon-divider.svg" width="100%" alt="Neon Gradient Divider"/>
+</p>
 
 <!-- CONTRIBUTION SNAKE -->
 
@@ -522,7 +540,9 @@ For the detailed company names, roles, duration and responsibilities, visit my L
 
 </div>
 
----
+<p align="center">
+  <img src="./assets/neon-divider.svg" width="100%" alt="Neon Gradient Divider"/>
+</p>
 
 <!-- CONTRIBUTION ACTIVITY -->
 
@@ -535,7 +555,9 @@ For the detailed company names, roles, duration and responsibilities, visit my L
 </div>
 
 
----
+<p align="center">
+  <img src="./assets/neon-divider.svg" width="100%" alt="Neon Gradient Divider"/>
+</p>
 
 ## 💚 MY CONTRIBUTION ANALYTICS
 
@@ -560,7 +582,9 @@ For the detailed company names, roles, duration and responsibilities, visit my L
 ---
 
 
----
+<p align="center">
+  <img src="./assets/neon-divider.svg" width="100%" alt="Neon Gradient Divider"/>
+</p>
 
 <!-- PROFILE SUMMARY -->
 
@@ -580,7 +604,9 @@ For the detailed company names, roles, duration and responsibilities, visit my L
 </a>
 </div>
 
----
+<p align="center">
+  <img src="./assets/neon-divider.svg" width="100%" alt="Neon Gradient Divider"/>
+</p>
 
 <!-- DEVELOPER PHILOSOPHY -->
 
@@ -621,7 +647,9 @@ class Developer:
 
 </div>
 
----
+<p align="center">
+  <img src="./assets/neon-divider.svg" width="100%" alt="Neon Gradient Divider"/>
+</p>
 
 <!-- FOOTER -->
 
