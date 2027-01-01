@@ -1,0 +1,21 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="18" viewBox="0 0 1200 18">
+  <defs>
+    <linearGradient id="neon" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7B2CFF" stop-opacity="0"/>
+      <stop offset="12%" stop-color="#7B2CFF"/>
+      <stop offset="48%" stop-color="#1769FF"/>
+      <stop offset="85%" stop-color="#00D9FF"/>
+      <stop offset="100%" stop-color="#00D9FF" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="glow" x="-10%" y="-100%" width="120%" height="300%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <path d="M20 9 H1180" stroke="url(#neon)" stroke-width="3" opacity="0.65" filter="url(#glow)"/>
+  <path d="M20 9 H1180" stroke="url(#neon)" stroke-width="1.5"/>
+</svg>
