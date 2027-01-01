@@ -52,50 +52,14 @@
 
 
 ## 🌸 ABOUT ME
-
-```bash
-┌──────────────────────────────────────────────────────────────────────┐
-│  ● 🔴  ● 🟡  ● 🟢                         sanhita@kolkata: ~/about   │
-├──────────────────────────────────────────────────────────────────────┤
-│                                                                      │
-│  ➜ ~ whoami                                                          │
-│                                                                      │
-│  Sanhita Bhattacharjee                                               │
-│  Computer Science Engineering Student · Kolkata, India               │
-│                                                                      │
-│  ➜ ~ cat mission.txt                                                 │
-│                                                                      │
-│  ▸ Exploring Cybersecurity, AI & Machine Learning                    │
-│  ▸ Building intelligent applications and modern web experiences      │
-│  ▸ Turning creative ideas into practical projects                    │
-│                                                                      │
-│  ➜ ~ ls ~/exploring                                                  │
-│                                                                      │
-│  cybersecurity/  artificial-intelligence/  web-development/           │
-│  programming/    network-security/         software-engineering/      │
-│                                                                      │
-│  ➜ ~ echo $ASK_ME_ABOUT                                              │
-│                                                                      │
-│  Cybersecurity · Ethical Hacking · AI/ML · Web Development           │
-│  Problem Solving · Software Development                              │
-│                                                                      │
-│  ➜ ~ cat fun_fact.txt                                                │
-│                                                                      │
-│  I love participating in hackathons and transforming ideas          │
-│  into innovative projects! 💜                                        │
-│                                                                      │
-│  ➜ ~                                                              _  │
-│                                                                      │
-└──────────────────────────────────────────────────────────────────────┘
-```
-
 <p align="center">
-  💜 Dream Big. Build Bigger. Never Stop Learning.
+  <img src="https://raw.githubusercontent.com/Sanhita2006/Sanhita2006/main/assets/sanhita-terminal-about.gif" alt="Sanhita Animated Terminal About Me" width="100%"/>
 </p>
 
 ---
 
 <!-- CONNECT -->
+
 
 <h2 align="center">🌐 CONNECT WITH ME</h2>
 
