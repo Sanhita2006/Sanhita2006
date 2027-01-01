@@ -51,27 +51,47 @@
 ---
 
 
-<!-- ABOUT ME -->
+## 🌸 ABOUT ME
 
-<h2 align="center">🌸 ABOUT ME</h2>
+```bash
+┌──────────────────────────────────────────────────────────────────────┐
+│  ● 🔴  ● 🟡  ● 🟢                         sanhita@kolkata: ~/about   │
+├──────────────────────────────────────────────────────────────────────┤
+│                                                                      │
+│  ➜ ~ whoami                                                          │
+│                                                                      │
+│  Sanhita Bhattacharjee                                               │
+│  Computer Science Engineering Student · Kolkata, India               │
+│                                                                      │
+│  ➜ ~ cat mission.txt                                                 │
+│                                                                      │
+│  ▸ Exploring Cybersecurity, AI & Machine Learning                    │
+│  ▸ Building intelligent applications and modern web experiences      │
+│  ▸ Turning creative ideas into practical projects                    │
+│                                                                      │
+│  ➜ ~ ls ~/exploring                                                  │
+│                                                                      │
+│  cybersecurity/  artificial-intelligence/  web-development/           │
+│  programming/    network-security/         software-engineering/      │
+│                                                                      │
+│  ➜ ~ echo $ASK_ME_ABOUT                                              │
+│                                                                      │
+│  Cybersecurity · Ethical Hacking · AI/ML · Web Development           │
+│  Problem Solving · Software Development                              │
+│                                                                      │
+│  ➜ ~ cat fun_fact.txt                                                │
+│                                                                      │
+│  I love participating in hackathons and transforming ideas          │
+│  into innovative projects! 💜                                        │
+│                                                                      │
+│  ➜ ~                                                              _  │
+│                                                                      │
+└──────────────────────────────────────────────────────────────────────┘
+```
 
-Hey there! I'm **Sanhita Bhattacharjee**, a Computer Science Engineering student passionate about technology, cybersecurity, artificial intelligence and software development.
-
-I love exploring new technologies, participating in hackathons and transforming creative ideas into practical projects.
-
-- 🎓 Pursuing B.Tech in Computer Science & Engineering.
-- 🔐 Interested in Cybersecurity, Network Security, Cryptography and Ethical Hacking.
-- 🤖 Exploring Artificial Intelligence and Machine Learning.
-- 💻 Building AI-powered applications and modern web experiences.
-- 🏆 Participating in hackathons and collaborative technical challenges.
-- 🌱 Continuously improving my programming and problem-solving skills.
-- ✨ Interested in developing technology that solves real-world problems.
-
-<div align="center">
-
-> 💜 Dream Big. Build Bigger. Never Stop Learning.
-
-</div>
+<p align="center">
+  💜 Dream Big. Build Bigger. Never Stop Learning.
+</p>
 
 ---
 
