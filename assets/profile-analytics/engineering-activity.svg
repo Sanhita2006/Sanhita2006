@@ -39,7 +39,7 @@
         <text x="350.0" y="25.0"
           text-anchor="middle" fill="#e5fff9"
           font-size="13" font-family="monospace"
-          font-weight="bold">Commits: 226</text>
+          font-weight="bold">Commits: 235</text>
         
         <text x="515.0" y="190.0"
           text-anchor="middle" fill="#e5fff9"
@@ -56,7 +56,7 @@
           font-size="13" font-family="monospace"
           font-weight="bold">Reviews: 0</text>
         
-    <polygon points="350.0,50.0 351.85840707964604,190.0 350.0,190.0 350.0,190.0"
+    <polygon points="350.0,50.0 351.78723404255317,190.0 350.0,190.0 350.0,190.0"
       fill="#3de2bf" fill-opacity=".25"
       stroke="#48e8d0" stroke-width="2"/>
-    <circle cx="350.0" cy="50.0" r="4" fill="#67f5dc"/><circle cx="351.85840707964604" cy="190.0" r="4" fill="#67f5dc"/><circle cx="350.0" cy="190.0" r="4" fill="#67f5dc"/><circle cx="350.0" cy="190.0" r="4" fill="#67f5dc"/></svg>
+    <circle cx="350.0" cy="50.0" r="4" fill="#67f5dc"/><circle cx="351.78723404255317" cy="190.0" r="4" fill="#67f5dc"/><circle cx="350.0" cy="190.0" r="4" fill="#67f5dc"/><circle cx="350.0" cy="190.0" r="4" fill="#67f5dc"/></svg>

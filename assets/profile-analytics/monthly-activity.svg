@@ -32,7 +32,7 @@
         </text>
         <text x="50" y="265" text-anchor="middle"
           fill="#a5d8d1" font-size="11" font-family="monospace">
-          Jan
+          Feb
         </text>
         
         <rect x="89" y="240.0" width="30"
@@ -43,7 +43,7 @@
         </text>
         <text x="104" y="265" text-anchor="middle"
           fill="#a5d8d1" font-size="11" font-family="monospace">
-          Feb
+          Mar
         </text>
         
         <rect x="143" y="240.0" width="30"
@@ -54,7 +54,7 @@
         </text>
         <text x="158" y="265" text-anchor="middle"
           fill="#a5d8d1" font-size="11" font-family="monospace">
-          Mar
+          Apr
         </text>
         
         <rect x="197" y="240.0" width="30"
@@ -65,94 +65,94 @@
         </text>
         <text x="212" y="265" text-anchor="middle"
           fill="#a5d8d1" font-size="11" font-family="monospace">
-          Apr
-        </text>
-        
-        <rect x="251" y="240.0" width="30"
-          height="0.0" rx="4" fill="url(#bar)"/>
-        <text x="266" y="235.0" text-anchor="middle"
-          fill="#e4fffa" font-size="11" font-family="monospace">
-          0
-        </text>
-        <text x="266" y="265" text-anchor="middle"
-          fill="#a5d8d1" font-size="11" font-family="monospace">
           May
         </text>
         
-        <rect x="305" y="239.24418604651163" width="30"
+        <rect x="251" y="239.24418604651163" width="30"
           height="0.7558139534883721" rx="4" fill="url(#bar)"/>
-        <text x="320" y="234.24418604651163" text-anchor="middle"
+        <text x="266" y="234.24418604651163" text-anchor="middle"
           fill="#e4fffa" font-size="11" font-family="monospace">
           1
         </text>
-        <text x="320" y="265" text-anchor="middle"
+        <text x="266" y="265" text-anchor="middle"
           fill="#a5d8d1" font-size="11" font-family="monospace">
           Jun
         </text>
         
-        <rect x="359" y="226.3953488372093" width="30"
+        <rect x="305" y="226.3953488372093" width="30"
           height="13.604651162790699" rx="4" fill="url(#bar)"/>
-        <text x="374" y="221.3953488372093" text-anchor="middle"
+        <text x="320" y="221.3953488372093" text-anchor="middle"
           fill="#e4fffa" font-size="11" font-family="monospace">
           18
         </text>
-        <text x="374" y="265" text-anchor="middle"
+        <text x="320" y="265" text-anchor="middle"
           fill="#a5d8d1" font-size="11" font-family="monospace">
           Jul
         </text>
         
-        <rect x="413" y="235.46511627906978" width="30"
+        <rect x="359" y="235.46511627906978" width="30"
           height="4.534883720930233" rx="4" fill="url(#bar)"/>
-        <text x="428" y="230.46511627906978" text-anchor="middle"
+        <text x="374" y="230.46511627906978" text-anchor="middle"
           fill="#e4fffa" font-size="11" font-family="monospace">
           6
         </text>
-        <text x="428" y="265" text-anchor="middle"
+        <text x="374" y="265" text-anchor="middle"
           fill="#a5d8d1" font-size="11" font-family="monospace">
           Aug
         </text>
         
-        <rect x="467" y="240.0" width="30"
+        <rect x="413" y="240.0" width="30"
           height="0.0" rx="4" fill="url(#bar)"/>
-        <text x="482" y="235.0" text-anchor="middle"
+        <text x="428" y="235.0" text-anchor="middle"
           fill="#e4fffa" font-size="11" font-family="monospace">
           0
         </text>
-        <text x="482" y="265" text-anchor="middle"
+        <text x="428" y="265" text-anchor="middle"
           fill="#a5d8d1" font-size="11" font-family="monospace">
           Sep
         </text>
         
-        <rect x="521" y="224.12790697674419" width="30"
+        <rect x="467" y="224.12790697674419" width="30"
           height="15.872093023255813" rx="4" fill="url(#bar)"/>
-        <text x="536" y="219.12790697674419" text-anchor="middle"
+        <text x="482" y="219.12790697674419" text-anchor="middle"
           fill="#e4fffa" font-size="11" font-family="monospace">
           21
         </text>
-        <text x="536" y="265" text-anchor="middle"
+        <text x="482" y="265" text-anchor="middle"
           fill="#a5d8d1" font-size="11" font-family="monospace">
           Oct
         </text>
         
-        <rect x="575" y="199.18604651162792" width="30"
+        <rect x="521" y="199.18604651162792" width="30"
           height="40.81395348837209" rx="4" fill="url(#bar)"/>
-        <text x="590" y="194.18604651162792" text-anchor="middle"
+        <text x="536" y="194.18604651162792" text-anchor="middle"
           fill="#e4fffa" font-size="11" font-family="monospace">
           54
         </text>
-        <text x="590" y="265" text-anchor="middle"
+        <text x="536" y="265" text-anchor="middle"
           fill="#a5d8d1" font-size="11" font-family="monospace">
           Nov
         </text>
         
-        <rect x="629" y="110.0" width="30"
+        <rect x="575" y="110.0" width="30"
           height="130.0" rx="4" fill="url(#bar)"/>
-        <text x="644" y="105.0" text-anchor="middle"
+        <text x="590" y="105.0" text-anchor="middle"
           fill="#e4fffa" font-size="11" font-family="monospace">
           172
         </text>
-        <text x="644" y="265" text-anchor="middle"
+        <text x="590" y="265" text-anchor="middle"
           fill="#a5d8d1" font-size="11" font-family="monospace">
           Dec
+        </text>
+        
+        <rect x="629" y="233.19767441860466" width="30"
+          height="6.802325581395349" rx="4" fill="url(#bar)"/>
+        <text x="644" y="228.19767441860466" text-anchor="middle"
+          fill="#e4fffa" font-size="11" font-family="monospace">
+          9
+        </text>
+        <text x="644" y="265" text-anchor="middle"
+          fill="#a5d8d1" font-size="11" font-family="monospace">
+          Jan
         </text>
         </svg>
