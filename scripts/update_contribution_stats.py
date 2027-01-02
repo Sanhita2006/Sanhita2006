@@ -1,4 +1,3 @@
-
 import os
 import json
 import urllib.request
@@ -55,6 +54,9 @@ with urllib.request.urlopen(request) as response:
 if result.get("errors"):
     raise RuntimeError(result["errors"])
 
+if not result.get("data") or not result["data"].get("user"):
+    raise RuntimeError("GitHub user data could not be fetched.")
+
 calendar = result["data"]["user"]["contributionsCollection"]["contributionCalendar"]
 
 days = [
@@ -73,13 +75,18 @@ for day in days:
     months[(date.year, date.month)] += count
     weekdays[day["weekday"]] += count
 
-# Keep the latest 12 calendar months
+
+# ==========================================
+# MONTHLY CONTRIBUTION DATA
+# ==========================================
+
 month_keys = []
 year, month = today.year, today.month
 
 for _ in range(12):
     month_keys.append((year, month))
     month -= 1
+
     if month == 0:
         month = 12
         year -= 1
@@ -87,14 +94,13 @@ for _ in range(12):
 month_keys.reverse()
 
 month_values = [months[key] for key in month_keys]
+
 month_labels = [
     datetime(key[0], key[1], 1).strftime("%b")
     for key in month_keys
 ]
 
-weekday_values = [
-    weekdays[i] for i in range(7)
-]
+weekday_values = [weekdays[i] for i in range(7)]
 
 weekday_labels = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"]
 
@@ -106,34 +112,35 @@ def write_svg(filename, content):
         file.write(content)
 
 
-
 # ==========================================
 # 1. 3D ISOMETRIC CONTRIBUTION CALENDAR
 # ==========================================
 
-width, height = 1100, 430
+width, height = 1100, 450
 
 svg = [
     f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}">',
     '<rect width="100%" height="100%" rx="20" fill="#080d18"/>',
 
-    # Title
     '<text x="38" y="55" fill="#f0f6fc" font-size="32" font-weight="bold" font-family="Arial">A year of contributions</text>',
 
-    # Subtle glow
     '<defs>',
+
     '<linearGradient id="barFront" x1="0" y1="0" x2="1" y2="1">',
     '<stop offset="0%" stop-color="#39f59b"/>',
     '<stop offset="100%" stop-color="#08a85d"/>',
     '</linearGradient>',
+
     '<linearGradient id="barSide" x1="0" y1="0" x2="0" y2="1">',
     '<stop offset="0%" stop-color="#087c55"/>',
     '<stop offset="100%" stop-color="#04543e"/>',
     '</linearGradient>',
+
     '<linearGradient id="barTop" x1="0" y1="0" x2="1" y2="1">',
     '<stop offset="0%" stop-color="#a0ffbd"/>',
     '<stop offset="100%" stop-color="#20d982"/>',
     '</linearGradient>',
+
     '</defs>'
 ]
 
@@ -141,39 +148,61 @@ max_count = max(
     (d["contributionCount"] for d in days),
     default=1
 )
+
 max_count = max(max_count, 1)
 
-# Isometric grid dimensions
+
+# ==========================================
+# GRID POSITION AND DIRECTION
+# ==========================================
+
 tile_w = 10
 tile_h = 5
 
-# Grid position and perspective
 start_x = 65
-start_y = 260
-week_step_x = 17
-week_step_y = -2.5
-day_step_x = 10
-day_step_y = 9
+start_y = 220
 
-# Draw floor tiles first
+# IMPORTANT:
+# Positive week_step_y makes the calendar
+# slope DOWNWARD towards the RIGHT.
+# This creates the direction shown in
+# your reference image.
+
+week_step_x = 17
+week_step_y = 2.2
+
+day_step_x = 10
+day_step_y = 7.5
+
+
+# ==========================================
+# DRAW FLOOR TILES
+# ==========================================
+
 for wi, week in enumerate(calendar["weeks"]):
+
     for di, day in enumerate(week["contributionDays"]):
 
         x = start_x + wi * week_step_x + di * day_step_x
         y = start_y + wi * week_step_y + di * day_step_y
 
-        # Isometric floor tile
         svg.append(
             f'<polygon points="'
             f'{x},{y} '
             f'{x+tile_w},{y-tile_h} '
             f'{x+tile_w*2},{y} '
             f'{x+tile_w},{y+tile_h}'
-            f'" fill="#142b36" stroke="#1b3943" stroke-width="0.7"/>'
+            f'" fill="#142b36" '
+            f'stroke="#1b3943" stroke-width="0.7"/>'
         )
 
-# Draw contribution bars above the grid
+
+# ==========================================
+# DRAW 3D CONTRIBUTION BARS
+# ==========================================
+
 for wi, week in enumerate(calendar["weeks"]):
+
     for di, day in enumerate(week["contributionDays"]):
 
         count = day["contributionCount"]
@@ -188,21 +217,23 @@ for wi, week in enumerate(calendar["weeks"]):
 
         top_y = y - bar_height
 
-        # Intensity-based green shades
         intensity = count / max_count
 
         if intensity < 0.25:
             front = "#087f50"
             side = "#045b42"
             top = "#20c879"
+
         elif intensity < 0.50:
             front = "#0ba968"
             side = "#08734e"
             top = "#38e995"
+
         elif intensity < 0.75:
             front = "#12c879"
             side = "#07885b"
             top = "#69f5aa"
+
         else:
             front = "#20dc88"
             side = "#0b9660"
@@ -238,9 +269,13 @@ for wi, week in enumerate(calendar["weeks"]):
             f'" fill="{top}"/>'
         )
 
-# Small pixel-art cat decoration
+
+# ==========================================
+# PIXEL ART CAT DECORATION
+# ==========================================
+
 cat_x = 925
-cat_y = 105
+cat_y = 100
 pixel = 9
 
 cat_pixels = [
@@ -254,6 +289,7 @@ cat_pixels = [
 ]
 
 for px, py in cat_pixels:
+
     svg.append(
         f'<rect x="{cat_x + px*pixel}" '
         f'y="{cat_y + py*pixel}" '
@@ -266,28 +302,42 @@ svg.append(
     f'<rect x="{cat_x+2*pixel}" y="{cat_y+2*pixel}" '
     f'width="5" height="5" fill="#ffd166"/>'
 )
+
 svg.append(
     f'<rect x="{cat_x+6*pixel}" y="{cat_y+2*pixel}" '
     f'width="5" height="5" fill="#ffd166"/>'
 )
 
-# Decorative stars
+
+# ==========================================
+# DECORATIVE STARS
+# ==========================================
+
 svg.append(
-    '<path d="M1020 85 l5 10 10 5 -10 5 -5 10 -5 -10 -10 -5 10 -5 Z" fill="#ffbd4a"/>'
+    '<path d="M1040 85 l5 10 10 5 -10 5 -5 10 -5 -10 -10 -5 10 -5 Z" fill="#ffbd4a"/>'
 )
+
 svg.append(
     '<path d="M895 145 l4 7 7 4 -7 4 -4 7 -4 -7 -7 -4 7 -4 Z" fill="#ec70c5"/>'
 )
 
-# Peak contribution count
+
+# ==========================================
+# PEAK CONTRIBUTION COUNT
+# ==========================================
+
 svg.append(
-    f'<text x="38" y="390" fill="#c9d1d9" '
-    f'font-size="20" font-family="Arial">Peak day · {max_count}</text>'
+    f'<text x="38" y="415" fill="#c9d1d9" '
+    f'font-size="20" font-family="Arial">'
+    f'Peak day · {max_count}</text>'
 )
 
 svg.append("</svg>")
 
-write_svg("assets/contribution-3d.svg", "\n".join(svg))
+write_svg(
+    "assets/contribution-3d.svg",
+    "\n".join(svg)
+)
 
 
 # ==========================================
@@ -303,19 +353,24 @@ svg = [
 
 
 def draw_panel(x, title, subtitle, labels, values, colors):
+
     panel_width = 510
     panel_height = 340
 
     svg.append(
-        f'<rect x="{x}" y="20" width="{panel_width}" height="{panel_height}" rx="12" fill="#0d1422"/>'
+        f'<rect x="{x}" y="20" width="{panel_width}" '
+        f'height="{panel_height}" rx="12" fill="#0d1422"/>'
     )
 
     svg.append(
-        f'<text x="{x+22}" y="57" fill="#f0f6fc" font-size="23" font-weight="bold">{escape(title)}</text>'
+        f'<text x="{x+22}" y="57" fill="#f0f6fc" '
+        f'font-size="23" font-weight="bold">'
+        f'{escape(title)}</text>'
     )
 
     svg.append(
-        f'<text x="{x+22}" y="91" fill="#aebdcc" font-size="15">{escape(subtitle)}</text>'
+        f'<text x="{x+22}" y="91" fill="#aebdcc" '
+        f'font-size="15">{escape(subtitle)}</text>'
     )
 
     max_value = max(values, default=1)
@@ -324,23 +379,35 @@ def draw_panel(x, title, subtitle, labels, values, colors):
     left = x + 25
     base = 285
     available_width = 460
+
     slot = available_width / len(values)
     bar_width = min(35, slot * 0.58)
 
     for i, (label, value) in enumerate(zip(labels, values)):
+
         bx = left + i * slot + (slot - bar_width) / 2
+
         bar_height = (value / max_value) * 145
 
         svg.append(
-            f'<rect x="{bx:.1f}" y="{base-bar_height:.1f}" width="{bar_width:.1f}" height="{bar_height:.1f}" rx="5" fill="{colors[i % len(colors)]}"/>'
+            f'<rect x="{bx:.1f}" '
+            f'y="{base-bar_height:.1f}" '
+            f'width="{bar_width:.1f}" '
+            f'height="{bar_height:.1f}" '
+            f'rx="5" fill="{colors[i % len(colors)]}"/>'
         )
 
         svg.append(
-            f'<text x="{bx+bar_width/2:.1f}" y="{base-bar_height-9:.1f}" text-anchor="middle" fill="#e6edf3" font-size="14">{value}</text>'
+            f'<text x="{bx+bar_width/2:.1f}" '
+            f'y="{base-bar_height-9:.1f}" '
+            f'text-anchor="middle" fill="#e6edf3" '
+            f'font-size="14">{value}</text>'
         )
 
         svg.append(
-            f'<text x="{bx+bar_width/2:.1f}" y="310" text-anchor="middle" fill="#c9d1d9" font-size="14">{escape(label)}</text>'
+            f'<text x="{bx+bar_width/2:.1f}" y="310" '
+            f'text-anchor="middle" fill="#c9d1d9" '
+            f'font-size="14">{escape(label)}</text>'
         )
 
 
@@ -359,13 +426,31 @@ draw_panel(
     "Your coding activity throughout the week",
     weekday_labels,
     weekday_values,
-    ["#19dcb0", "#13c9dc", "#43c7f2", "#729bff", "#a17cff", "#d45df0", "#38ef91"]
+    [
+        "#19dcb0",
+        "#13c9dc",
+        "#43c7f2",
+        "#729bff",
+        "#a17cff",
+        "#d45df0",
+        "#38ef91"
+    ]
 )
 
 svg.append("</svg>")
 
-write_svg("assets/activity-breakdown.svg", "\n".join(svg))
+write_svg(
+    "assets/activity-breakdown.svg",
+    "\n".join(svg)
+)
+
+
+# ==========================================
+# FINISHED
+# ==========================================
 
 print("Profile statistics generated successfully!")
 print("Total contributions:", calendar["totalContributions"])
 print("Peak day:", max_count)
+print("Generated: assets/contribution-3d.svg")
+print("Generated: assets/activity-breakdown.svg")
