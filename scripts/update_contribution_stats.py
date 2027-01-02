@@ -106,62 +106,183 @@ def write_svg(filename, content):
         file.write(content)
 
 
+
 # ==========================================
 # 1. 3D ISOMETRIC CONTRIBUTION CALENDAR
 # ==========================================
 
-width, height = 1100, 390
+width, height = 1100, 430
 
 svg = [
     f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}">',
-    '<rect width="100%" height="100%" rx="18" fill="#080d18"/>',
-    '<text x="38" y="48" fill="#f0f6fc" font-size="30" font-weight="bold">A year of contributions</text>'
+    '<rect width="100%" height="100%" rx="20" fill="#080d18"/>',
+
+    # Title
+    '<text x="38" y="55" fill="#f0f6fc" font-size="32" font-weight="bold" font-family="Arial">A year of contributions</text>',
+
+    # Subtle glow
+    '<defs>',
+    '<linearGradient id="barFront" x1="0" y1="0" x2="1" y2="1">',
+    '<stop offset="0%" stop-color="#39f59b"/>',
+    '<stop offset="100%" stop-color="#08a85d"/>',
+    '</linearGradient>',
+    '<linearGradient id="barSide" x1="0" y1="0" x2="0" y2="1">',
+    '<stop offset="0%" stop-color="#087c55"/>',
+    '<stop offset="100%" stop-color="#04543e"/>',
+    '</linearGradient>',
+    '<linearGradient id="barTop" x1="0" y1="0" x2="1" y2="1">',
+    '<stop offset="0%" stop-color="#a0ffbd"/>',
+    '<stop offset="100%" stop-color="#20d982"/>',
+    '</linearGradient>',
+    '</defs>'
 ]
 
-max_count = max((d["contributionCount"] for d in days), default=1)
+max_count = max(
+    (d["contributionCount"] for d in days),
+    default=1
+)
 max_count = max(max_count, 1)
 
-# Isometric grid
+# Isometric grid dimensions
+tile_w = 10
+tile_h = 5
+
+# Grid position and perspective
+start_x = 65
+start_y = 260
+week_step_x = 17
+week_step_y = -2.5
+day_step_x = 10
+day_step_y = 9
+
+# Draw floor tiles first
 for wi, week in enumerate(calendar["weeks"]):
     for di, day in enumerate(week["contributionDays"]):
-        count = day["contributionCount"]
 
-        x = 55 + wi * 18 + di * 13
-        y = 225 - wi * 2.2 + di * 11
+        x = start_x + wi * week_step_x + di * day_step_x
+        y = start_y + wi * week_step_y + di * day_step_y
 
-        # Floor tile
+        # Isometric floor tile
         svg.append(
-            f'<polygon points="{x},{y} {x+10},{y+5} {x+10},{y+12} {x},{y+7}" fill="#142332"/>'
+            f'<polygon points="'
+            f'{x},{y} '
+            f'{x+tile_w},{y-tile_h} '
+            f'{x+tile_w*2},{y} '
+            f'{x+tile_w},{y+tile_h}'
+            f'" fill="#142b36" stroke="#1b3943" stroke-width="0.7"/>'
         )
+
+# Draw contribution bars above the grid
+for wi, week in enumerate(calendar["weeks"]):
+    for di, day in enumerate(week["contributionDays"]):
+
+        count = day["contributionCount"]
 
         if count == 0:
             continue
 
-        bar_height = max(5, (count / max_count) * 125)
+        x = start_x + wi * week_step_x + di * day_step_x
+        y = start_y + wi * week_step_y + di * day_step_y
 
-        bottom = y
-        top = y - bar_height
+        bar_height = max(6, (count / max_count) * 125)
 
-        colors = ["#087f50", "#10a968", "#19c878", "#39e58d"]
-        color = colors[min(3, int(count / max_count * 4))]
+        top_y = y - bar_height
+
+        # Intensity-based green shades
+        intensity = count / max_count
+
+        if intensity < 0.25:
+            front = "#087f50"
+            side = "#045b42"
+            top = "#20c879"
+        elif intensity < 0.50:
+            front = "#0ba968"
+            side = "#08734e"
+            top = "#38e995"
+        elif intensity < 0.75:
+            front = "#12c879"
+            side = "#07885b"
+            top = "#69f5aa"
+        else:
+            front = "#20dc88"
+            side = "#0b9660"
+            top = "#a0ffbd"
 
         # Front face
         svg.append(
-            f'<polygon points="{x},{top} {x+10},{top+5} {x+10},{bottom+5} {x},{bottom}" fill="{color}"/>'
+            f'<polygon points="'
+            f'{x},{top_y} '
+            f'{x+tile_w},{top_y+tile_h} '
+            f'{x+tile_w},{y+tile_h} '
+            f'{x},{y}'
+            f'" fill="{front}"/>'
         )
 
         # Right face
         svg.append(
-            f'<polygon points="{x+10},{top+5} {x+18},{top+1} {x+18},{bottom+1} {x+10},{bottom+5}" fill="#087c55"/>'
+            f'<polygon points="'
+            f'{x+tile_w},{top_y+tile_h} '
+            f'{x+tile_w*2},{top_y} '
+            f'{x+tile_w*2},{y} '
+            f'{x+tile_w},{y+tile_h}'
+            f'" fill="{side}"/>'
         )
 
         # Top face
         svg.append(
-            f'<polygon points="{x},{top} {x+8},{top-4} {x+18},{top+1} {x+10},{top+5}" fill="#55f2a4"/>'
+            f'<polygon points="'
+            f'{x},{top_y} '
+            f'{x+tile_w},{top_y-tile_h} '
+            f'{x+tile_w*2},{top_y} '
+            f'{x+tile_w},{top_y+tile_h}'
+            f'" fill="{top}"/>'
         )
 
+# Small pixel-art cat decoration
+cat_x = 925
+cat_y = 105
+pixel = 9
+
+cat_pixels = [
+    (1,0),(2,0),(3,0),(5,0),(6,0),(7,0),
+    (0,1),(1,1),(3,1),(5,1),(7,1),(8,1),
+    (0,2),(1,2),(2,2),(3,2),(4,2),(5,2),(6,2),(7,2),(8,2),
+    (0,3),(2,3),(3,3),(5,3),(6,3),(8,3),
+    (1,4),(2,4),(3,4),(4,4),(5,4),(6,4),(7,4),
+    (2,5),(3,5),(5,5),(6,5),
+    (1,6),(2,6),(6,6),(7,6)
+]
+
+for px, py in cat_pixels:
+    svg.append(
+        f'<rect x="{cat_x + px*pixel}" '
+        f'y="{cat_y + py*pixel}" '
+        f'width="{pixel}" height="{pixel}" '
+        f'rx="1" fill="#b77aff"/>'
+    )
+
+# Cat eyes
 svg.append(
-    f'<text x="38" y="355" fill="#c9d1d9" font-size="20">Peak day : {max_count}</text>'
+    f'<rect x="{cat_x+2*pixel}" y="{cat_y+2*pixel}" '
+    f'width="5" height="5" fill="#ffd166"/>'
+)
+svg.append(
+    f'<rect x="{cat_x+6*pixel}" y="{cat_y+2*pixel}" '
+    f'width="5" height="5" fill="#ffd166"/>'
+)
+
+# Decorative stars
+svg.append(
+    '<path d="M1020 85 l5 10 10 5 -10 5 -5 10 -5 -10 -10 -5 10 -5 Z" fill="#ffbd4a"/>'
+)
+svg.append(
+    '<path d="M895 145 l4 7 7 4 -7 4 -4 7 -4 -7 -7 -4 7 -4 Z" fill="#ec70c5"/>'
+)
+
+# Peak contribution count
+svg.append(
+    f'<text x="38" y="390" fill="#c9d1d9" '
+    f'font-size="20" font-family="Arial">Peak day · {max_count}</text>'
 )
 
 svg.append("</svg>")
